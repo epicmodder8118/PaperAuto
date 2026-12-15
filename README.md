@@ -59,30 +59,27 @@ Official Discord: https://discord.gg/harbourmasters
 
 # Quick Start
 
-PaperBoat does not include any copyrighted assets.  You are required to provide a supported copy of the game.
+This fork currently provides **Linux x86_64 only**.
+
+PaperBoat does not include any copyrighted assets. You must provide your own legally obtained, supported copy of the game.
 
 ### 1. Verify your ROM dump
 US SHA1 Hash: `3837f44cda784b466c9a2d99df70d77c322b97a0`
-You can verify you have dumped a supported copy of the game by using the compatibility checker at https://paperboat.equipment/.
 
-### 2. Download PaperBoat from [Releases](https://github.com/HarbourMasters/PaperBoat/releases)
+You can verify that you have a supported copy of the game using the compatibility checker at https://paperboat.equipment/.
 
-### 3. Launch the Game!
-#### Windows
-* Extract the zip
-* Launch `paperboat.exe`
+### 2. Download the Linux build
+Download the latest Linux AppImage from the [PaperAuto Releases](https://github.com/epicmodder8118/PaperAuto/releases).
 
-#### Linux
-* Place your supported copy of the game in the same folder as the appimage.
-* Execute `paperboat.appimage`. You may have to `chmod +x` the appimage via terminal.
+### 3. Launch the game
+- Place your supported ROM in the same folder as the AppImage.
+- Make the AppImage executable in your file manager's properties if needed.
+- Run the AppImage and allow PaperBoat to generate its game files.
 
-#### macOS
-* Run `paperboat.app`.
-* When prompted, select your supported copy of the game.
+### 4. Enable EZ Robot
+In-game, open **Enhancements → Gameplay** and enable **EZ, Robot do for me**.
 
-### 4. Play!
-
-Congratulations, you are now sailing with PaperBoat! Have fun!
+Have fun, and remember this is an experimental community modification!
 
 # Configuration
 
