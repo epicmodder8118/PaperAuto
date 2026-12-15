@@ -101,9 +101,8 @@ Currently, there are three rendering APIs supported: DirectX 11 (Windows), OpenG
 
 If you're having an issue with crashing, you can also change the API manually in the `paperboat.cfg.json` file by finding the `"Backend": {` section and updating the backend ID and name. Be sure to use one of the valid values:
 
-- `0` = DirectX 11 (default on Windows)
+- `0` = Vulkan
 - `1` = OpenGL
-- `2` = Metal (default on macOS)
 
 # Custom Assets
 
