@@ -1,4 +1,47 @@
-# PaperBoat
+# PaperBoat — EZ Robot Edition
+
+> **Community modification / fork of [HarbourMasters/PaperBoat](https://github.com/HarbourMasters/PaperBoat).**
+> This repository preserves the upstream PaperBoat project as its foundation and develops an additional gameplay option called **EZ, Robot do for me**, focused on automating Paper Mario 64 battle action commands.
+>
+> This is **not an official Harbour Masters release** and is not affiliated with Nintendo. The original PaperBoat project, its developers, assets, and licenses remain credited to their respective owners.
+
+## About this fork
+
+The goal of this fork is to offer an optional assist feature while retaining PaperBoat's original game, configuration, and platform foundations.
+
+### EZ, Robot do for me
+
+The planned/in-progress feature set includes:
+- Automatic success for supported attack action commands.
+- Automatic success for supported timed defensive blocks.
+- Automatic completion of button-mashing commands.
+- Automated completion of the Tidal Wave sequence.
+- An in-game toggle under **Enhancements → Gameplay → EZ, Robot do for me**.
+
+The feature is intended to be optional: players can enable or disable it in the game's menu.
+
+**Development status:** this fork is being prepared. Release binaries and the feature branch will be published here after integration and testing. Until then, the upstream `develop` branch remains the starting point.
+
+## Downloads
+
+When a build is ready, releases will be published on the [PaperAuto Releases page](https://github.com/epicmodder8118/PaperAuto/releases).
+
+## ROM and copyright notice
+
+PaperBoat does not include copyrighted game data. You must provide your own legally obtained, compatible Paper Mario 64 ROM. This repository and its releases do not include ROM images, personal save files, or third-party translation mods.
+
+## Upstream project
+
+- **Original repository:** https://github.com/HarbourMasters/PaperBoat
+- **Official website:** https://www.harbourmasters.org/
+- **Official Discord:** https://discord.gg/harbourmasters
+
+Changes in this fork are separate from the upstream project. Please report issues specific to this modification in this repository; for issues affecting unmodified PaperBoat, consult the upstream project.
+
+---
+
+## Original PaperBoat project
+
 *Harbour Masters port of Paper Mario 64*
 
 Developers:
